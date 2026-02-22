@@ -1,0 +1,40 @@
+{
+  "train_losses": [
+    0.1636007765219325,
+    0.029677629766483155,
+    0.01853688404200569,
+    0.014660850167274475,
+    0.013136492243834905
+  ],
+  "val_losses": [
+    0.022201567073352635,
+    0.01313000509981066,
+    0.009646844526287168,
+    0.010197338880971074,
+    0.009378272981848568
+  ],
+  "test_loss": 0.01040722441393882,
+  "best_val_loss": 0.009378272981848568,
+  "metadata": {
+    "num_nodes": 39,
+    "node_features": 4,
+    "edge_features": 2,
+    "output_dim": 4,
+    "num_samples": 5000
+  },
+  "args": {
+    "bus_system": "ieee39",
+    "task": "OPF",
+    "data_root": "dataset_pf_opf",
+    "hidden_dim": 128,
+    "n_layers": 3,
+    "dropout": 0.1,
+    "epochs": 5,
+    "batch_size": 64,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "no_cuda": false,
+    "max_samples": 5000,
+    "save_dir": "models"
+  }
+}
